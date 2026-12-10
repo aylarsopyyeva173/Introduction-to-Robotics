@@ -157,8 +157,7 @@ The code contains the LCD driver, joystick configuration, ultrasonic sensor func
 
 A demonstration video showing the assembled hardware and the game functionality will be provided here.
 
-(https://github.com/aylarsopyyeva173/Introduction-to-Robotics/blob/main/homework_7/WhatsApp%20Video%202026-12-10%20at%208.17.13%20PM.mp4)
-
+homework_7/WhatsApp Video 2026-12-10 at 8.17.13 PM.mp4
 ## 11. Conclusion
 
 Sensor Arcade combines embedded programming, sensor integration, and interactive game development in one project.
